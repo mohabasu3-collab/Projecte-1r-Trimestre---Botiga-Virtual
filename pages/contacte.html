@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="ca">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacta amb l'equip d'ALLPC'S per resoldre els teus dubtes.">
+  <title>Contacta'ns | ALLPC'S</title>
+  <link rel="stylesheet" href="../css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="topbar">
+      <a class="brand" href="../index.html" aria-label="ALLPC'S, pàgina d'inici">ALL<span>PC'S</span></a>
+      <a class="cart-link" href="cistell.html">Cistell (3)</a>
+    </div>
+    <nav class="main-nav" aria-label="Navegació principal">
+      <a href="components.html">Altres components</a>
+      <a href="contacte.html" aria-current="page">Contacta'ns</a>
+    </nav>
+  </header>
+
+  <main class="page-main form-layout">
+    <section class="page-heading">
+      <p class="eyebrow">SOM AQUÍ PER AJUDAR-TE</p>
+      <h1>Contacta'ns</h1>
+      <p>Tens algun dubte sobre un producte o una comanda? Escriu-nos.</p>
+    </section>
+
+    <p class="form-note">Aquest formulari és una mostra visual i encara no envia dades.</p>
+    <form class="contact-form">
+      <fieldset class="form-section">
+        <legend>Les teves dades</legend>
+        <div class="form-field">
+          <label for="name">Nom i cognoms</label>
+          <input id="name" name="name" type="text" autocomplete="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Correu electrònic</label>
+          <input id="email" name="email" type="email" autocomplete="email" required>
+        </div>
+        <div class="form-field">
+          <label for="phone">Telèfon (opcional)</label>
+          <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="9 xifres">
+        </div>
+      </fieldset>
+
+      <fieldset class="form-section">
+        <legend>La teva consulta</legend>
+        <div class="form-field">
+          <label for="reason">Motiu del contacte</label>
+          <select id="reason" name="reason" required>
+            <option value="">Tria un motiu</option>
+            <option value="producte">Dubte sobre un producte</option>
+            <option value="comanda">Seguiment d'una comanda</option>
+            <option value="devolucio">Devolució o garantia</option>
+            <option value="altre">Altres consultes</option>
+          </select>
+        </div>
+        <div class="form-field">
+          <label for="order">Número de comanda (opcional)</label>
+          <input id="order" name="order" type="text" placeholder="Per exemple: BF-12345">
+        </div>
+        <div class="form-field">
+          <span class="form-label">Com prefereixes que et contestem?</span>
+          <div class="radio-options">
+            <label><input type="radio" name="reply" value="email" checked> Per correu</label>
+            <label><input type="radio" name="reply" value="phone"> Per telèfon</label>
+          </div>
+        </div>
+        <div class="form-field">
+          <label for="message">Missatge</label>
+          <textarea id="message" name="message" placeholder="Explica'ns en què et podem ajudar..." required></textarea>
+        </div>
+      </fieldset>
+
+      <label class="privacy-check">
+        <input type="checkbox" name="privacy" required>
+        He llegit i accepto la política de privacitat.
+      </label>
+      <div class="form-actions">
+        <button class="button-secondary" type="reset">Esborra-ho tot</button>
+        <button class="button" type="submit" disabled>Enviament no configurat</button>
+      </div>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <p>© 2026 ALLPC'S · Projecte de pràctiques</p>
+    <a href="../index.html">Torna a l'inici</a>
+  </footer>
+</body>
+</html>
