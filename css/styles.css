@@ -343,6 +343,12 @@ main {
   font-size: 1.05rem;
 }
 
+.category-icon svg,
+.component-icon svg {
+  width: 44px;
+  height: 44px;
+}
+
 .category-card strong,
 .category-card small {
   display: block;
